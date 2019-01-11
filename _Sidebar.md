@@ -1,6 +1,6 @@
 **Basics**
 - [Home](https://github.com/Glyff/wiki/wiki/)
-- [Glyff Whitepaper](https://github.com/ethereum/wiki/wiki/White-Paper)
+- [Glyff Whitepaper]
 - [Glyff Introduction]
 - [Uses: DAOs and dapps]
 - [Getting Ether](https://github.com/ethereum/wiki/wiki/Getting-Ether)
