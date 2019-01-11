@@ -1,11 +1,11 @@
 **Basics**
 - [Home](https://github.com/Glyff/wiki/wiki/)
-- [Glyff Whitepaper]
-- [Glyff Introduction]
-- [Uses: DAOs and dapps]
-- [Getting Ether](https://github.com/ethereum/wiki/wiki/Getting-Ether)
-- [Releases]
-- [FAQs]
-- [Design Rationale]
+- [Glyff Whitepaper]()
+- [Glyff Introduction]()
+- [Uses: DAOs and dapps]()
+- [Getting Glyff]()
+- [Releases]()
+- [FAQs]()
+- [Design Rationale]()
 - [Ethereum Wiki](https://github.com/ethereum/wiki/wiki) 
-- [Glossary]
+- [Glossary]()
