@@ -7,5 +7,4 @@
 - [Releases]()
 - [FAQs]()
 - [Design Rationale]()
-- [Ethereum Wiki](https://github.com/ethereum/wiki/wiki) 
 - [Glossary]()
