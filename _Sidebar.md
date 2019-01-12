@@ -3,6 +3,7 @@
 - [Glyff Whitepaper]()
 - [Glyff Introduction]()
 - [Uses: DAOs and dapps]()
+- [[Mining]]
 - [Getting Glyff]()
 - [Releases]()
 - [FAQs]()
