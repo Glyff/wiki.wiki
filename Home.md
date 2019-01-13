@@ -4,7 +4,7 @@
 
 > Glyff wiki covering all things related to Glyff
 
-This is the community maintained wiki covering all sorts of information on the next-generation peer-to-peer technology platform built by Smartex.io LTD, including **Glyff**, _the generalized blockchain for private smart contract development_, as well as any sister protocol. See [here](https://github.com/glyff/wiki/wiki/Glyff-introduction) for an introduction, and other pages in the sidebar.
+This is the community maintained wiki covering all sorts of information on the next-generation peer-to-peer technology platform built by Smartex.io LTD, including **Glyff**, _a blockchain for private smart contract development_, as well as any sister protocol. See [here](https://github.com/glyff/wiki/wiki/Glyff-introduction) for an introduction, and other pages in the sidebar.
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
