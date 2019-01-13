@@ -20,7 +20,6 @@ This is the community maintained wiki covering all sorts of information on the n
 - [Getting started](#getting-started)
 - [Downloads](#downloads)
 - [Status / Releases / Development timeline / Roadmap](#status--releases--development-timeline--roadmap)
-- [Don't get lost](#dont-get-lost)
 
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -67,7 +66,6 @@ See [here] Work in progress
 ## Status / Releases / Development timeline / Roadmap
 
 See [Here] Work in progress 
-
 
 Wiki pages for node implementations, as follows:
 
