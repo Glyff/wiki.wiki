@@ -2,7 +2,7 @@
 - [[Home]]
 - [Glyff Whitepaper Draft](https://glyff.io/gw?glyff-wp)
 - [[Glyff Introduction]]
-- [Uses: DAOs and dapps]()
+- [[Decentralized Applications|Decentralized-apps-(dapps)]]
 - [[Mining]]
 - [Getting Glyff]()
 - [Releases]()
