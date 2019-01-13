@@ -4,8 +4,8 @@
 - [[Glyff Introduction]]
 - [[Decentralized Applications|Decentralized-apps-(dapps)]]
 - [[Mining]]
-- [Getting Glyff]()
-- [Releases]()
-- [FAQs]()
+- [[Getting Glyff]]
+- [[Releases]]
+- [[FAQs]]
 - [[Design Rationale]]
-- [Glossary]()
+- [[Glossary]]
