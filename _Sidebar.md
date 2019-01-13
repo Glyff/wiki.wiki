@@ -7,5 +7,5 @@
 - [Getting Glyff]()
 - [Releases]()
 - [FAQs]()
-- [Design Rationale]()
+- [[Design Rationale]]
 - [Glossary]()
