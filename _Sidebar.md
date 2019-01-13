@@ -1,7 +1,7 @@
 **Basics**
-- [Home](https://github.com/Glyff/wiki/wiki/)
+- [[Home]](
 - [Glyff Whitepaper Draft](https://glyff.io/gw?glyff-wp)
-- [Glyff Introduction]()
+- [[Glyff Introduction]]
 - [Uses: DAOs and dapps]()
 - [[Mining]]
 - [Getting Glyff]()
