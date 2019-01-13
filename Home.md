@@ -27,7 +27,7 @@ This is the community maintained wiki covering all sorts of information on the n
 
 ## Issues 
 
-If you have a technical issue with a specific client, application or tool, e.g. those listed [here](https://github.com/glyff/wiki/wiki/Clients,-tools,-dapp-browsers,-wallets-and-other-projects), please ask in the Gitter room of that project, and if your issue is still not resolved, post an issue in the repo for that project. Please only create an issue if you can't fix it by editing yourself, it doesn't get resolved via the [Gitter documentation room](https://gitter.im/glyff/documentation) (including pinging someone who knows how to handle the issue, or asking/finding out who knows then pinging them) and only if it is related to the wiki. 
+If you have a technical issue, please ask in the general Lobby or in the room specific for that project, and if your issue is still not resolved, post an issue in the corresponding repository. Please only create an issue if you can't fix it by editing yourself, it doesn't get resolved via the [Gitter room](https://gitter.im/glyff/lobby)  
 
 ## Contribution guidelines
 
@@ -54,25 +54,20 @@ Please permit your contributions to be under the [CC0 license](https://creativec
 
 ## Getting started
 
-To get the basic concepts of Glyff visit [http://glyff.org](http://glyff.org/). For another introduction targeted for end users but also for developers and others, see [here](https://github.com/glyff/wiki/wiki/Glyff-introduction). If you want to get a deeper understanding, start by reading the [whitepaper](https://github.com/glyff/wiki/wiki/White-Paper) and the [design rationale](https://github.com/glyff/wiki/wiki/Design-Rationale). For a more formal review, read the [yellow paper](https://glyff.github.io/yellowpaper/paper.pdf). If you are interested in being a core developer, find a project that interests you, and start contributing to that (maybe pro-bono initially, until maintainers like you and decide to hire you). For Glyff research and protocol architecture, visit [https://ethresear.ch](https://ethresear.ch/) as well as https://github.com/glyff/wiki/wiki/R&D. If you are interested in developing smart contracts you can see [here](https://en.wikipedia.org/wiki/Glyff#Programming_languages), as well as under [ÐApp Development](https://github.com/glyff/wiki/wiki/%C3%90App-Development) (which is also in the sidebar).
+To get the basic concepts of Glyff visit [https://glyff.io](https://glyff.io/). For another introduction targeted for end users but also for developers and others, see [here](https://github.com/glyff/wiki/wiki/Glyff-introduction). If you want to get a deeper understanding, start by reading the [whitepaper](https://glyff.io/gw?glyff-wp) and the [design rationale](https://github.com/glyff/wiki/wiki/Design-Rationale). This is a work in progress
 
-For getting started guides, see here
-
-* [Step-by-Step Guide: Getting Started with Glyff Mist Wallet](https://medium.com/@attores/step-by-step-guide-getting-started-with-glyff-mist-wallet-772a3cc99af4)
-* [Create a Hello World Contract in glyff](https://www.glyff.org/greeter)
-* [How to create a private Glyff network Comments Feed](https://omarmetwally.wordpress.com/2017/07/25/how-to-create-a-private-glyff-network/)
+* [Step-by-Step Guide: Getting Started with Glyff Wallet]()
+* [Create a Hello World Contract in glyff]()
+* [How to join Glyff private testnet]()
 
 ## Downloads
 
-See [here](https://github.com/glyff/wiki/wiki/Clients).
+See [here] Work in progress 
 
 ## Status / Releases / Development timeline / Roadmap
 
-See [here](https://github.com/glyff/wiki/wiki/Releases).
+See [Here] Work in progress 
 
-## Don't get lost
-
-If you have any question, check the [FAQS](https://github.com/glyff/wiki/wiki/FAQS) and [Glossary](https://github.com/glyff/wiki/wiki/Glossary).
 
 Wiki pages for node implementations, as follows:
 
