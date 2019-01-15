@@ -3,6 +3,7 @@
 - [Glyff Whitepaper Draft](https://glyff.io/gw?glyff-wp)
 - [[Glyff Introduction]]
 - [[Decentralized Applications|Decentralized-apps-(dapps)]]
+- [[Atum token]]
 - [[Mining]]
 - [[Getting Glyff]]
 - [[Releases]]
