@@ -90,7 +90,7 @@ This function  returns the  maximum number of shielded transactions this contrac
 This function returns the number of shielded transactions that can be still be processed
 
 
-### Methods
+### Shielded transfers
 
 #### shield
 	function shield(bytes proof, bytes32 send_nf, bytes32 cm, uint64 value) public 
