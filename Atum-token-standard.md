@@ -104,7 +104,7 @@ Adds an unshielding of private funds.
 
 #### shieldedTransfer
 
-	function shieldedTransfer(bytes proof, bytes32 anchor,bytes32 spend_nf_1, bytes32 spend_nf_2,bytes32 send_nf_1, bytes32 send_nf_2,bytes32 cm_1, bytes32 cm_2) public
+	function shieldedTransfer(bytes signature, bytes proof, bytes32 anchor,bytes32 spend_nf_1, bytes32 spend_nf_2,bytes32 send_nf_1, bytes32 send_nf_2,bytes32 cm_1, bytes32 cm_2) public
 
 Creates a private transfer of shielded funds.
 
