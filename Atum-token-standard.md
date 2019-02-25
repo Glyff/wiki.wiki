@@ -42,7 +42,7 @@ One way to add this functionality is to create a new opcode. However, this would
 
 While our team is currently working hard on a cross-platform wallet application, we are still ahead of the release. 
 At the moment of writing,  the easiest way to interact with Atum tokens is to use the helper script located at this 
-[repository](https://github.com/Glyff/glyff-demo). The script will perform the following functions: 
+[repository](https://github.com/Glyff/atum-demo). The script will perform the following functions: 
 
 - manage the spending key, from which the shielded payment address is derived
 -  keep track of notes that have been received across each Atum token contract
